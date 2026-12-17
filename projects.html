@@ -104,21 +104,21 @@
                             </div>
 
                             <div class="project-header">
-                                <h3 class="project-title">AI Budget Tracker</h3>
+                                <h3 class="project-title">AI Wedding Planner</h3>
                                 <p class="project-subtitle">
-                                    Intelligent Financial Management Platform
+                                    Full-Stack Planning App with an AI Assistant
                                 </p>
                             </div>
 
                             <div class="project-description">
                                 <p>
-                                    A comprehensive full-stack application that
-                                    leverages artificial intelligence to provide
-                                    intelligent budget tracking, expense
-                                    categorization, and financial insights. The
-                                    platform integrates real-time banking data
-                                    with AI-powered analysis to help users make
-                                    informed financial decisions.
+                                    Planning my own wedding had too many moving
+                                    parts for a spreadsheet, so I built a web app
+                                    for it with a product designer. It tracks the
+                                    budget, payment schedules, vendors, guests and
+                                    tasks in one place, and adds a Claude-powered
+                                    assistant that answers questions and suggests
+                                    updates from the live planning data.
                                 </p>
                             </div>
 
@@ -127,28 +127,34 @@
                                 <ul class="feature-list">
                                     <li>
                                         <span class="feature-icon">🤖</span>
-                                        AI-powered expense categorization and
-                                        pattern recognition
+                                        AI assistant with intent routing: each
+                                        question pulls only the matching live data
+                                        (budget, vendors, guests or tasks) into
+                                        the model's context
                                     </li>
                                     <li>
-                                        <span class="feature-icon">🏦</span>
-                                        Real-time bank account integration via
-                                        Plaid API
+                                        <span class="feature-icon">✅</span>
+                                        Confirm-before-write: the assistant
+                                        proposes data changes as structured
+                                        actions, and nothing is saved until the
+                                        user approves
                                     </li>
                                     <li>
-                                        <span class="feature-icon">📊</span>
-                                        Intelligent budget recommendations and
-                                        alerts
+                                        <span class="feature-icon">📝</span>
+                                        AI weekly briefing that turns dashboard
+                                        data into a short "focus this week"
+                                        summary
                                     </li>
                                     <li>
-                                        <span class="feature-icon">📱</span>
-                                        Responsive web interface with intuitive
-                                        dashboards
+                                        <span class="feature-icon">💳</span>
+                                        Budget built from payment schedules, with
+                                        mark-paid flow and per-person totals
                                     </li>
                                     <li>
                                         <span class="feature-icon">🔒</span>
-                                        Enterprise-grade security and data
-                                        encryption
+                                        Google sign-in and Postgres row-level
+                                        security, with a tested proof that one
+                                        account can't read another's data
                                     </li>
                                 </ul>
                             </div>
@@ -157,76 +163,42 @@
                                 <h4>Technical Architecture</h4>
                                 <div class="architecture-grid">
                                     <div class="architecture-layer">
-                                        <div class="layer-title">Frontend</div>
-                                        <div class="layer-tech">React.js</div>
+                                        <div class="layer-title">App</div>
+                                        <div class="layer-tech">Next.js 14</div>
                                         <div class="layer-desc">
-                                            Modern, responsive user interface
+                                            React front end and API routes
                                         </div>
                                     </div>
                                     <div class="architecture-layer">
-                                        <div class="layer-title">
-                                            Backend API
-                                        </div>
-                                        <div class="layer-tech">FastAPI</div>
+                                        <div class="layer-title">Auth</div>
+                                        <div class="layer-tech">NextAuth</div>
                                         <div class="layer-desc">
-                                            High-performance Python backend
+                                            Google OAuth sign-in
                                         </div>
                                     </div>
                                     <div class="architecture-layer">
                                         <div class="layer-title">Database</div>
-                                        <div class="layer-tech">PostgreSQL</div>
+                                        <div class="layer-tech">
+                                            Supabase (PostgreSQL)
+                                        </div>
                                         <div class="layer-desc">
-                                            Robust relational database
+                                            Views for budget rollups, row-level
+                                            security
                                         </div>
                                     </div>
                                     <div class="architecture-layer">
                                         <div class="layer-title">AI Engine</div>
-                                        <div class="layer-tech">OpenAI API</div>
+                                        <div class="layer-tech">Claude API</div>
                                         <div class="layer-desc">
-                                            Advanced language processing
+                                            Assistant and weekly briefing
                                         </div>
                                     </div>
                                     <div class="architecture-layer">
-                                        <div class="layer-title">Banking</div>
-                                        <div class="layer-tech">Plaid API</div>
+                                        <div class="layer-title">Hosting</div>
+                                        <div class="layer-tech">Vercel</div>
                                         <div class="layer-desc">
-                                            Secure financial data integration
+                                            Auto-deploys on every push to main
                                         </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="project-progress">
-                                <div class="progress-header">
-                                    <span class="progress-label"
-                                        >Development Progress</span
-                                    >
-                                    <span class="progress-percentage">75%</span>
-                                </div>
-                                <div class="progress-bar">
-                                    <div
-                                        class="progress-fill"
-                                        style="width: 75%"
-                                    ></div>
-                                </div>
-                                <div class="progress-milestones">
-                                    <div class="milestone completed">
-                                        ✓ Backend API Development
-                                    </div>
-                                    <div class="milestone completed">
-                                        ✓ Database Schema Design
-                                    </div>
-                                    <div class="milestone completed">
-                                        ✓ AI Integration
-                                    </div>
-                                    <div class="milestone current">
-                                        🔄 Frontend Development
-                                    </div>
-                                    <div class="milestone">
-                                        ⏳ Security Implementation
-                                    </div>
-                                    <div class="milestone">
-                                        ⏳ Testing & Deployment
                                     </div>
                                 </div>
                             </div>
