@@ -2922,3 +2922,12 @@ body {
         padding: 1.5rem;
     }
 }
+
+/* JC logo links back to the home page */
+.nav-home {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
