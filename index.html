@@ -3,266 +3,508 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Jaeseok Choi - AI-Driven Software Engineer & Entrepreneur</title>
+        <title>Jaeseok Choi · Software Engineer, Applied AI</title>
+        <meta name="description" content="Jaeseok Choi is a software engineer building AI systems and test automation at Samsung Electronics America, and co-founder of AKP Sports Foundation." />
+        <meta name="theme-color" content="#0c0c0b" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Jaeseok Choi · Software Engineer, Applied AI" />
+        <meta property="og:description" content="Jaeseok Choi is a software engineer building AI systems and test automation at Samsung Electronics America, and co-founder of AKP Sports Foundation." />
+        <meta property="og:url" content="https://jaeseok-choi.com/" />
+        <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap"
+        />
         <link rel="stylesheet" href="styles.css" />
+        <script>
+            document.documentElement.classList.add("js");
+        </script>
     </head>
-    <body>
-        <div class="container">
-            <!-- Top Right Navigation -->
-            <nav class="top-nav" id="topNav">
-                <div class="nav-brand">
-                    <a href="index.html" class="nav-home" aria-label="Home"><h2 class="nav-title">JC</h2></a>
-                </div>
-                <div class="nav-menu" id="navMenu">
-                    <a
-                        href="https://www.linkedin.com/in/jaeseokchoi/"
-                        target="_blank"
-                        class="nav-linkedin"
-                    >
-                        <svg
-                            class="nav-linkedin-icon"
-                            viewBox="0 0 24 24"
-                            fill="currentColor"
-                        >
-                            <path
-                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
-                            />
-                        </svg>
-                    </a>
-                    <a
-                        href="https://github.com/cam-choi9"
-                        target="_blank"
-                        class="nav-linkedin"
-                        aria-label="GitHub"
-                    >
-                        <svg
-                            class="nav-linkedin-icon"
-                            viewBox="0 0 24 24"
-                            fill="currentColor"
-                        >
-                            <path
-                                d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
-                            />
-                        </svg>
-                    </a>
+    <body data-page="home">
+        <a class="skip-link" href="#main">Skip to content</a>
+
+        <header class="top-nav" id="topNav">
+            <div class="wrap nav-inner">
+                <a href="index.html" class="nav-home" aria-label="Jaeseok Choi, home">
+                    <span class="nav-mark">JC</span>
+                    <span class="nav-name">Jaeseok Choi</span>
+                </a>
+                <button
+                    class="nav-toggle"
+                    id="navToggle"
+                    type="button"
+                    aria-label="Open menu"
+                    aria-expanded="false"
+                    aria-controls="navMenu"
+                >
+                    <span></span>
+                </button>
+                <nav class="nav-menu" id="navMenu" aria-label="Main">
                     <ul class="nav-links">
-                        <li>
-                            <a
-                                href="index.html"
-                                class="nav-link active"
-                                data-page="home"
-                                >Home</a
-                            >
-                        </li>
-                        <li>
-                            <a
-                                href="experience.html"
-                                class="nav-link"
-                                data-page="experience"
-                                >Experience</a
-                            >
-                        </li>
-                        <li>
-                            <a
-                                href="projects.html"
-                                class="nav-link"
-                                data-page="projects"
-                                >Projects</a
-                            >
-                        </li>
-                        <li>
-                            <a
-                                href="skills.html"
-                                class="nav-link"
-                                data-page="skills"
-                                >Skills</a
-                            >
-                        </li>
+                        <li><a href="index.html" class="nav-link active" data-page="home" aria-current="page">Home</a></li>
+                        <li><a href="experience.html" class="nav-link" data-page="experience">Experience</a></li>
+                        <li><a href="projects.html" class="nav-link" data-page="projects">Projects</a></li>
+                        <li><a href="skills.html" class="nav-link" data-page="skills">Skills</a></li>
                     </ul>
-                    <button class="nav-toggle" id="navToggle">☰</button>
-                </div>
-            </nav>
+                    <span class="nav-divider" aria-hidden="true"></span>
+                    <div class="nav-social">
+                        <a
+                            href="https://github.com/cam-choi9"
+                            target="_blank"
+                            rel="noopener"
+                            class="nav-icon"
+                            aria-label="GitHub"
+                            ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a
+                        >
+                        <a
+                            href="https://www.linkedin.com/in/jaeseokchoi/"
+                            target="_blank"
+                            rel="noopener"
+                            class="nav-icon"
+                            aria-label="LinkedIn"
+                            ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a
+                        >
+                        <a
+                            href="Jaeseok_Choi_Resume.pdf"
+                            target="_blank"
+                            rel="noopener"
+                            class="btn btn-secondary btn-sm nav-resume"
+                            >Resume</a
+                        >
+                    </div>
+                </nav>
+            </div>
+        </header>
 
-            <!-- Main Content -->
-            <main class="main-content">
-                <div class="animated-background" id="animatedBg"></div>
-
-                <section class="hero-section">
-                    <div class="hero-content">
+        <main id="main">
+            <section class="hero">
+                <div class="wrap hero-grid">
+                    <div class="hero-copy reveal">
+                        <span class="eyebrow"><span class="dot"></span>Software Engineer · Applied AI</span>
                         <h1 class="hero-name" id="heroName">Jaeseok Choi</h1>
-                        <div class="hero-subtitle">
-                            <span class="typing-text" id="typingText"
-                                >AI-Driven Software Engineer &
-                                Entrepreneur</span
-                            >
-                            <span class="cursor" id="cursor">|</span>
-                        </div>
-
-                        <div class="hero-description">
-                            <p class="intro-text">
-                                I design intelligent systems that integrate AI,
-                                software engineering, and data-driven strategy
-                                to create scalable solutions for complex
-                                real-world problems.
+                        <p class="hero-role">
+                            I build <strong>AI systems and automation</strong>
+                            that solve real-world problems at scale.
+                        </p>
+                        <div class="hero-intro">
+                            <p>
+                                I design intelligent systems that bring
+                                together AI, software engineering and
+                                data-driven strategy.
                             </p>
-                            <p class="intro-text">
-                                Currently, I work at Samsung Electronics America,
-                                driving AI-powered QA innovations across
-                                multiple teams, while also leading the growth of
-                                AKP Sports Foundation, a national nonprofit
-                                impacting 10,000+ participants.
-                            </p>
-                            <p class="intro-text">
-                                NVIDIA-Certified Associate: Generative AI LLMs
-                                (Oct 2026).
+                            <p>
+                                Currently at
+                                <strong>Samsung Electronics America</strong>,
+                                driving AI-powered QA work across multiple
+                                teams, from AI-based VOC analysis to Android
+                                test automation. I also lead the growth of
+                                <strong>AKP Sports Foundation</strong>, a
+                                national nonprofit impacting 10,000+
+                                participants.
                             </p>
                         </div>
-
                         <div class="hero-actions">
-                            <a href="experience.html" class="cta-button primary"
-                                >Explore Work</a
-                            >
-                            <a href="skills.html" class="cta-button secondary"
-                                >View Skills</a
+                            <a href="experience.html" class="btn btn-primary"
+                                >View experience <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a
                             >
                             <a
                                 href="Jaeseok_Choi_Resume.pdf"
-                                class="cta-button secondary"
+                                class="btn btn-secondary"
                                 target="_blank"
+                                rel="noopener"
                                 id="resumeBtn"
-                                >Download Resume</a
+                                ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg> Download resume</a
                             >
                         </div>
                     </div>
 
-                    <div class="hero-visual">
-                        <div class="profile-photo">
+                    <div class="hero-photo reveal">
+                        <div class="hero-photo-frame">
                             <img
-                                src="Profile1.jpg"
-                                alt="Jaeseok Choi Profile"
+                                src="profile.jpg"
+                                alt="Portrait of Jaeseok Choi"
+                                width="667"
+                                height="1000"
                                 class="profile-img"
                             />
                         </div>
-                    </div>
-                </section>
-
-                <!-- Feature Blocks Section -->
-                <section class="feature-blocks">
-                    <div class="three-column-container">
-                        <div class="block samsung-block">
-                            <div class="block-visual samsung-visual"></div>
-                            <div class="block-title-row">
-                                <span class="block-title"
-                                    >Software QA Engineer</span
+                        <div class="hero-badge">
+                            <span class="hero-badge-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span>
+                            <span>
+                                <span class="hero-badge-label">Certified · Oct 2026</span>
+                                <span class="hero-badge-text"
+                                    >NVIDIA-Certified Associate: Generative AI
+                                    LLMs</span
                                 >
-                                <span class="block-separator"> | </span>
-                                <span class="block-company"
-                                    >Samsung Electronics America</span
-                                >
-                            </div>
-                            <div class="block-dates">Nov 2022 - Present</div>
-                            <p class="block-description">
-                                Leading AI integration and QA system design
-                                across multiple teams including MDE, Connected
-                                Car, AI Hub, and Software Validation. Pioneering
-                                automated testing solutions and cross-functional
-                                collaboration.
-                            </p>
-                            <div class="block-skills">
-                                <span class="skill-bubble">AI/ML</span>
-                                <span class="skill-bubble">Python</span>
-                                <span class="skill-bubble">QA Strategy</span>
-                                <span class="skill-bubble">Automation</span>
-                            </div>
-                            <div class="block-overlay">
-                                <a
-                                    href="experience.html"
-                                    class="block-button-hover"
-                                    >View Experience</a
-                                >
-                            </div>
-                        </div>
-
-                        <div class="block akp-block">
-                            <div class="block-visual akp-visual"></div>
-                            <div class="block-title-row">
-                                <span class="block-title"
-                                    >Co-Founder & Senior VP</span
-                                >
-                                <span class="block-separator"> | </span>
-                                <span class="block-company"
-                                    >AKP Sports Foundation</span
-                                >
-                            </div>
-                            <div class="block-dates">Jan 2022 - Present</div>
-                            <p class="block-description">
-                                Co-founded and scaled a 501(c)(3) non-profit to
-                                50+ international staff and 10,000+
-                                participants. Raised $100K+ in sponsorships and
-                                built partnerships with 75+ sponsors including
-                                Fortune 500 companies.
-                            </p>
-                            <div class="block-skills">
-                                <span class="skill-bubble">Operations</span>
-                                <span class="skill-bubble">Fundraising</span>
-                                <span class="skill-bubble">Leadership</span>
-                                <span class="skill-bubble">Partnerships</span>
-                            </div>
-                            <div class="block-overlay">
-                                <a
-                                    href="experience.html#akp-section"
-                                    class="block-button-hover"
-                                    >View Experience</a
-                                >
-                            </div>
-                        </div>
-
-                        <div class="block ai-block">
-                            <div class="block-visual ai-visual"></div>
-                            <div class="block-title-row">
-                                <span class="block-title">AI Wedding Planner</span>
-                                <span class="block-separator"> | </span>
-                                <span class="block-company"
-                                    >Full-Stack AI Project</span
-                                >
-                            </div>
-                            <div class="block-dates">In Development</div>
-                            <p class="block-description">
-                                Full-stack planning app for budget, payments,
-                                vendors, guests and tasks, with a Claude-powered
-                                assistant that answers questions from live
-                                planning data and writes a weekly focus summary.
-                            </p>
-                            <div class="block-skills">
-                                <span class="skill-bubble">Next.js</span>
-                                <span class="skill-bubble">Supabase</span>
-                                <span class="skill-bubble">Claude API</span>
-                                <span class="skill-bubble">PostgreSQL</span>
-                            </div>
-                            <div class="block-overlay">
-                                <a
-                                    href="projects.html"
-                                    class="block-button-hover"
-                                    >Explore Project</a
-                                >
-                            </div>
+                            </span>
                         </div>
                     </div>
-                </section>
+                </div>
+            </section>
 
-                <!-- Footer Section -->
-                <section class="footer-section">
-                    <div class="footer-content">
-                        <p class="footer-text">
-                            Designed and developed by Jaeseok Choi. Developed
-                            and maintained on Replit, version-controlled with
-                            Git, and deployed on Vercel. Typography uses the
-                            system font stack for performance.
+            <section class="wrap reveal" aria-label="Impact in numbers">
+                <div class="metrics">
+                    <div class="metric">
+                        <div class="metric-value">50%<span>+</span></div>
+                        <div class="metric-label">
+                            of the team's manual SmartThings app test scope
+                            replaced by automation
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-value">97.5<span>%</span></div>
+                        <div class="metric-label">
+                            recall from an AI classifier over 24,000+ VOC
+                            entries
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-value">300<span>+</span></div>
+                        <div class="metric-label">
+                            Python automation scripts optimized for testing
+                            workflows
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-value">10K<span>+</span></div>
+                        <div class="metric-label">
+                            participants reached through AKP Sports
+                            Foundation
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="experience">
+                <div class="wrap section-grid">
+                    <div class="section-side">
+                        <div class="section-side-inner reveal">
+                            <div class="section-index">01</div>
+                            <h2 class="section-title">Experience</h2>
+                            <p class="section-lede">
+                                Shipping AI and automation inside a large
+                                engineering org, and building an organization
+                                from zero.
+                            </p>
+                            <a href="experience.html" class="text-link"
+                                >Full experience <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a
+                            >
+                        </div>
+                    </div>
+
+                    <ol class="entries">
+                        <li class="entry reveal">
+                            <div class="entry-date">Nov 2022 — Present</div>
+                            <div>
+                                <h3 class="entry-title">
+                                    Software QA Engineer
+                                    <span class="at">·</span>
+                                    <a
+                                        href="https://www.samsung.com/us/"
+                                        target="_blank"
+                                        rel="noopener"
+                                        class="ext"
+                                        >Samsung Electronics America <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a
+                                    >
+                                </h3>
+                                <p class="entry-desc">
+                                    Leading AI integration and QA system
+                                    design across multiple teams, including
+                                    MDE, Connected Car, AI Hub and Software
+                                    Validation.
+                                </p>
+                                <ul class="entry-points">
+                                    <li>
+                                        <strong>SmartThings app test automation:</strong>
+                                        a Python tool built on uiautomator2
+                                        that has replaced over 50% of the
+                                        team's manual test scope, growing from
+                                        35 to 60 IoT devices and from 6 to 12
+                                        devices under test.
+                                    </li>
+                                    <li>
+                                        <strong>AI integration:</strong> an AI
+                                        classifier that pulls U.S.-specific
+                                        VOCs from 24,000+ SmartThings entries
+                                        at 97.5% recall, plus LLM-optimized
+                                        test case creation.
+                                    </li>
+                                    <li>
+                                        <strong>QA system design:</strong>
+                                        built the U.S. MDE test process that
+                                        keeps Galaxy compatible with the top
+                                        75% of SmartThings devices.
+                                    </li>
+                                </ul>
+                                <ul class="tags">
+                                    <li class="tag">Python</li>
+                                    <li class="tag">uiautomator2</li>
+                                    <li class="tag">LLM</li>
+                                    <li class="tag">Automation</li>
+                                    <li class="tag">QA Strategy</li>
+                                    <li class="tag">Data Analysis</li>
+                                </ul>
+                            </div>
+                        </li>
+
+                        <li class="entry reveal">
+                            <div class="entry-date">Jan 2022 — Present</div>
+                            <div>
+                                <h3 class="entry-title">
+                                    Co-Founder &amp; Senior VP
+                                    <span class="at">·</span>
+                                    <a
+                                        href="https://akpsports.org/"
+                                        target="_blank"
+                                        rel="noopener"
+                                        class="ext"
+                                        >AKP Sports Foundation <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a
+                                    >
+                                </h3>
+                                <p class="entry-desc">
+                                    Co-founded and scaled a 501(c)(3)
+                                    non-profit to 50+ international staff and
+                                    10,000+ participants.
+                                </p>
+                                <ul class="entry-points">
+                                    <li>
+                                        <strong>Partnerships:</strong> raised
+                                        $100K+ in sponsorships with 75+
+                                        sponsors, including Fortune 500
+                                        companies.
+                                    </li>
+                                    <li>
+                                        <strong>AI workflows:</strong>
+                                        automated event management and
+                                        analysis with AI tools and custom
+                                        workflows.
+                                    </li>
+                                    <li>
+                                        <strong>Web:</strong> built and run
+                                        the AKP website, which draws 30K+
+                                        visitors a year.
+                                    </li>
+                                </ul>
+                                <ul class="tags">
+                                    <li class="tag">Operations</li>
+                                    <li class="tag">Partnerships</li>
+                                    <li class="tag">Generative AI</li>
+                                    <li class="tag">Leadership</li>
+                                </ul>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+            </section>
+
+            <section class="section" id="projects">
+                <div class="wrap section-grid">
+                    <div class="section-side">
+                        <div class="section-side-inner reveal">
+                            <div class="section-index">02</div>
+                            <h2 class="section-title">Selected work</h2>
+                            <p class="section-lede">
+                                A full-stack AI product I'm building, and the
+                                tools I've shipped at work.
+                            </p>
+                            <a href="projects.html" class="text-link"
+                                >All projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a
+                            >
+                        </div>
+                    </div>
+
+                    <div>
+                        <article class="project-feature reveal">
+                            <div class="project-feature-body">
+                                <div class="project-kicker">
+                                    <span class="status">In development</span>
+                                    <span class="kicker-muted">Full-stack AI project</span>
+                                </div>
+                                <h3 class="project-name">AI Wedding Planner</h3>
+                                <p class="project-sub">
+                                    Full-stack planning app with an AI
+                                    assistant
+                                </p>
+                                <p class="project-text">
+                                    One place for budget, payments, vendors,
+                                    guests and tasks, with a Claude-powered
+                                    assistant that answers questions from live
+                                    planning data and writes a weekly focus
+                                    summary.
+                                </p>
+                                <ul class="tags">
+                                    <li class="tag">Next.js</li>
+                                    <li class="tag">Supabase</li>
+                                    <li class="tag">Claude API</li>
+                                    <li class="tag">PostgreSQL</li>
+                                </ul>
+                                <a href="projects.html" class="text-link"
+                                    >Read the case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a
+                                >
+                            </div>
+                            <div class="stack" aria-label="Architecture">
+                                <p class="stack-title">Architecture</p>
+                                <ol class="stack-list">
+                                    <li class="stack-item"><span class="stack-node">01</span><span><span class="stack-layer">App</span><span class="stack-tech">Next.js 14</span></span></li>
+                                    <li class="stack-item"><span class="stack-node">02</span><span><span class="stack-layer">Auth</span><span class="stack-tech">NextAuth · Google OAuth</span></span></li>
+                                    <li class="stack-item"><span class="stack-node">03</span><span><span class="stack-layer">Database</span><span class="stack-tech">Supabase (PostgreSQL)</span></span></li>
+                                    <li class="stack-item"><span class="stack-node">04</span><span><span class="stack-layer">AI engine</span><span class="stack-tech">Claude API</span></span></li>
+                                    <li class="stack-item"><span class="stack-node">05</span><span><span class="stack-layer">Hosting</span><span class="stack-tech">Vercel</span></span></li>
+                                </ol>
+                            </div>
+                        </article>
+
+                        <div class="card-row">
+                            <a href="experience.html#smartthings" class="mini-card reveal">
+                                <span class="kicker-muted">Work · Samsung</span>
+                                <h3>SmartThings App Test Automation</h3>
+                                <p>
+                                    Python and uiautomator2 tool that runs
+                                    SmartThings app QA across Android devices
+                                    of different form factors.
+                                </p>
+                                <ul class="tags">
+                                    <li class="tag neutral">Python</li>
+                                    <li class="tag neutral">uiautomator2</li>
+                                    <li class="tag neutral">Android</li>
+                                </ul>
+                            </a>
+                            <a href="experience.html#voc-classifier" class="mini-card reveal">
+                                <span class="kicker-muted">Work · Samsung</span>
+                                <h3>VOC Classifier</h3>
+                                <p>
+                                    AI classifier that narrows 24,000+
+                                    SmartThings entries to U.S.-specific VOCs,
+                                    tuned for high recall so relevant cases
+                                    aren't missed.
+                                </p>
+                                <ul class="tags">
+                                    <li class="tag neutral">AI/ML</li>
+                                    <li class="tag neutral">NLP</li>
+                                    <li class="tag neutral">Data Analysis</li>
+                                </ul>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="skills">
+                <div class="wrap section-grid">
+                    <div class="section-side">
+                        <div class="section-side-inner reveal">
+                            <div class="section-index">03</div>
+                            <h2 class="section-title">Skills</h2>
+                            <p class="section-lede">
+                                The languages, frameworks and tools I use day
+                                to day.
+                            </p>
+                            <a href="skills.html" class="text-link"
+                                >All skills <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a
+                            >
+                        </div>
+                    </div>
+
+                    <div class="skill-groups">
+                        <div class="skill-group reveal">
+                            <h3>Languages</h3>
+                            <ul class="tags">
+                                <li class="tag neutral">Python</li>
+                                <li class="tag neutral">JavaScript</li>
+                                <li class="tag neutral">Java</li>
+                                <li class="tag neutral">SQL</li>
+                            </ul>
+                        </div>
+                        <div class="skill-group reveal">
+                            <h3>AI &amp; data</h3>
+                            <ul class="tags">
+                                <li class="tag neutral">LLM Integration</li>
+                                <li class="tag neutral">OpenAI API</li>
+                                <li class="tag neutral">NLP</li>
+                                <li class="tag neutral">Data Pipelines</li>
+                            </ul>
+                        </div>
+                        <div class="skill-group reveal">
+                            <h3>Frameworks &amp; data stores</h3>
+                            <ul class="tags">
+                                <li class="tag neutral">FastAPI</li>
+                                <li class="tag neutral">React</li>
+                                <li class="tag neutral">Node.js</li>
+                                <li class="tag neutral">PostgreSQL</li>
+                                <li class="tag neutral">Firebase</li>
+                            </ul>
+                        </div>
+                        <div class="skill-group reveal">
+                            <h3>Testing &amp; tools</h3>
+                            <ul class="tags">
+                                <li class="tag neutral">QA Automation</li>
+                                <li class="tag neutral">uiautomator2</li>
+                                <li class="tag neutral">Git</li>
+                                <li class="tag neutral">RESTful APIs</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="wrap">
+                <div class="contact reveal">
+                    <div>
+                        <h2>Let's build something useful.</h2>
+                        <p>
+                            I like talking about AI systems, test automation
+                            and the tools that make engineering teams faster.
                         </p>
                     </div>
-                </section>
-            </main>
-        </div>
+                    <div class="contact-actions">
+                        <a
+                            href="https://www.linkedin.com/in/jaeseokchoi/"
+                            target="_blank"
+                            rel="noopener"
+                            class="btn btn-primary"
+                            >Connect on LinkedIn</a
+                        >
+                        <a
+                            href="Jaeseok_Choi_Resume.pdf"
+                            target="_blank"
+                            rel="noopener"
+                            class="btn btn-secondary"
+                            ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg> Resume</a
+                        >
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="wrap footer-inner">
+                <p class="footer-text">
+                    Designed and built by Jaeseok Choi in plain HTML, CSS and
+                    JavaScript. Version-controlled with Git and deployed on
+                    Vercel. Set in Inter.
+                </p>
+                <div class="footer-links">
+                    <a
+                        href="https://github.com/cam-choi9"
+                        target="_blank"
+                        rel="noopener"
+                        class="nav-icon"
+                        aria-label="GitHub"
+                        ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a
+                    >
+                    <a
+                        href="https://www.linkedin.com/in/jaeseokchoi/"
+                        target="_blank"
+                        rel="noopener"
+                        class="nav-icon"
+                        aria-label="LinkedIn"
+                        ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a
+                    >
+                </div>
+            </div>
+        </footer>
 
         <script src="script.js"></script>
     </body>
