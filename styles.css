@@ -1592,16 +1592,20 @@ a.mini-card:hover {
         align-items: stretch;
         gap: 0;
         padding: 8px 20px 24px;
-        background: rgba(12, 12, 11, 0.97);
-        backdrop-filter: blur(14px);
-        -webkit-backdrop-filter: blur(14px);
+        background: var(--bg);
         border-bottom: 1px solid var(--border);
+        box-shadow: 0 24px 48px -24px rgba(0, 0, 0, 0.9);
         opacity: 0;
         transform: translateY(-8px);
         pointer-events: none;
         visibility: hidden;
         transition: opacity 0.2s ease, transform 0.25s var(--ease),
             visibility 0.2s;
+    }
+
+    .nav-open .top-nav {
+        background: var(--bg);
+        border-bottom-color: var(--border);
     }
 
     .nav-open .nav-menu {
