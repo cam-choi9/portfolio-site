@@ -1124,7 +1124,8 @@ a.mini-card:hover {
    ========================================================================== */
 
 .page-header {
-    padding: 88px 0 56px;
+    padding-top: 88px;
+    padding-bottom: 56px;
 }
 
 .page-title {
@@ -1779,7 +1780,8 @@ a.mini-card:hover {
     }
 
     .page-header {
-        padding: 56px 0 40px;
+        padding-top: 56px;
+        padding-bottom: 40px;
     }
 
     .company {
