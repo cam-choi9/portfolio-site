@@ -9,7 +9,8 @@
         <meta property="og:type" content="website" />
         <meta property="og:title" content="Experience · Jaeseok Choi" />
         <meta property="og:description" content="Jaeseok Choi's experience at Samsung Electronics America and AKP Sports Foundation." />
-        <meta property="og:url" content="https://jaeseok-choi.com/experience.html" />
+        <meta property="og:url" content="https://jaeseok-choi.com/experience" />
+        <link rel="canonical" href="https://jaeseok-choi.com/experience" />
         <link rel="icon" href="favicon.svg" type="image/svg+xml" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -27,7 +28,7 @@
 
         <header class="top-nav" id="topNav">
             <div class="wrap nav-inner">
-                <a href="index.html" class="nav-home" aria-label="Jaeseok Choi, home">
+                <a href="/" class="nav-home" aria-label="Jaeseok Choi, home">
                     <span class="nav-mark">JC</span>
                     <span class="nav-name">Jaeseok Choi</span>
                 </a>
@@ -43,10 +44,10 @@
                 </button>
                 <nav class="nav-menu" id="navMenu" aria-label="Main">
                     <ul class="nav-links">
-                        <li><a href="index.html" class="nav-link" data-page="home">Home</a></li>
-                        <li><a href="experience.html" class="nav-link active" data-page="experience" aria-current="page">Experience</a></li>
-                        <li><a href="projects.html" class="nav-link" data-page="projects">Projects</a></li>
-                        <li><a href="skills.html" class="nav-link" data-page="skills">Skills</a></li>
+                        <li><a href="/" class="nav-link" data-page="home">Home</a></li>
+                        <li><a href="/experience" class="nav-link active" data-page="experience" aria-current="page">Experience</a></li>
+                        <li><a href="/projects" class="nav-link" data-page="projects">Projects</a></li>
+                        <li><a href="/skills" class="nav-link" data-page="skills">Skills</a></li>
                     </ul>
                     <span class="nav-divider" aria-hidden="true"></span>
                     <div class="nav-social">
@@ -150,16 +151,41 @@
                                 standardizing prompt frameworks across the
                                 division.
                             </p>
-                            <figure class="highlight-figure">
-                                <img
-                                    src="experience_images/samsung/US-score.png"
-                                    alt="Samsung AI integration dashboard"
-                                    class="exp-img"
-                                    loading="lazy"
-                                    width="1653"
-                                    height="827"
-                                />
-                                <figcaption>
+                            <figure class="highlight-figure viz" aria-labelledby="voc-viz-cap">
+                                <div class="viz-flow" role="list">
+                                    <div class="viz-node" role="listitem">
+                                        <b>24,000+</b>
+                                        <span>SmartThings VOC entries</span>
+                                    </div>
+                                    <div class="viz-arrow" aria-hidden="true"></div>
+                                    <div class="viz-node accent" role="listitem">
+                                        <b>AI classifier</b>
+                                        <span>Flags U.S.-specific issues</span>
+                                    </div>
+                                    <div class="viz-arrow" aria-hidden="true"></div>
+                                    <div class="viz-node" role="listitem">
+                                        <b>Smaller set</b>
+                                        <span>U.S. VOCs for manual review</span>
+                                    </div>
+                                </div>
+                                <div class="viz-bars">
+                                    <div class="viz-bar">
+                                        <div class="viz-bar-head"><span>Recall</span><b>97.5%</b></div>
+                                        <div class="viz-track"><div class="viz-fill accent" style="--v: 97.5%"></div></div>
+                                        <p>Share of real U.S. issues it catches</p>
+                                    </div>
+                                    <div class="viz-bar">
+                                        <div class="viz-bar-head"><span>Accuracy</span><b>92%+</b></div>
+                                        <div class="viz-track"><div class="viz-fill" style="--v: 92%"></div></div>
+                                        <p>Share of all entries labeled correctly</p>
+                                    </div>
+                                    <div class="viz-bar">
+                                        <div class="viz-bar-head"><span>Precision</span><b>71.9%</b></div>
+                                        <div class="viz-track"><div class="viz-fill muted" style="--v: 71.9%"></div></div>
+                                        <p>Share of flagged entries that are truly U.S.</p>
+                                    </div>
+                                </div>
+                                <figcaption id="voc-viz-cap">
                                     Trained an AI classifier to extract
                                     U.S.-specific VOCs from 24,000+ SmartThings
                                     entries to reduce the scope of manual
@@ -182,19 +208,37 @@
                                 issue tracking, reducing manual effort and
                                 improving reporting.
                             </p>
-                            <figure class="highlight-figure">
-                                <img
-                                    src="experience_images/samsung/VOC.jpg"
-                                    alt="Samsung VOC analysis dashboard"
-                                    class="exp-img"
-                                    loading="lazy"
-                                    width="1600"
-                                    height="839"
-                                />
-                                <figcaption>
-                                    Excel-based dashboard using Visual Basic
-                                    macros to track VOC trends and automate
-                                    reporting.
+                            <figure class="highlight-figure viz" aria-labelledby="auto-viz-cap">
+                                <div class="viz-pipeline">
+                                    <div class="viz-col">
+                                        <span class="viz-col-label">Inputs</span>
+                                        <div class="viz-chip">VOC data</div>
+                                        <div class="viz-chip">Device inventory</div>
+                                        <div class="viz-chip">Test issues</div>
+                                    </div>
+                                    <div class="viz-arrow" aria-hidden="true"></div>
+                                    <div class="viz-col">
+                                        <span class="viz-col-label">Automation</span>
+                                        <div class="viz-chip accent">Python test scripts</div>
+                                        <div class="viz-chip accent">Excel Visual Basic macros</div>
+                                    </div>
+                                    <div class="viz-arrow" aria-hidden="true"></div>
+                                    <div class="viz-col">
+                                        <span class="viz-col-label">Outputs</span>
+                                        <div class="viz-chip green">VOC trend dashboard</div>
+                                        <div class="viz-chip green">Inventory tracking</div>
+                                        <div class="viz-chip green">Automated reports</div>
+                                    </div>
+                                </div>
+                                <div class="highlight-stats two">
+                                    <div class="highlight-stat"><b>300+</b><span>Python automation scripts optimized</span></div>
+                                    <div class="highlight-stat"><b>Excel VBA</b><span>inventory, issue tracking and reporting</span></div>
+                                </div>
+                                <figcaption id="auto-viz-cap">
+                                    How the tooling fits together: Excel
+                                    Visual Basic macros turn raw VOC,
+                                    inventory and issue data into trend
+                                    dashboards and automated reports.
                                 </figcaption>
                             </figure>
                         </article>
