@@ -2306,6 +2306,161 @@ a.mini-card:hover {
     }
 }
 
-.case-head .case-link {
+/* Projects page: clickable case study preview */
+.case-title a {
+    color: inherit;
+    transition: color 0.2s ease;
+}
+
+.case-title a:hover {
+    color: var(--accent-strong);
+}
+
+.case-preview {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: 32px;
+    padding: 40px 44px 0;
+    border-bottom: 1px solid var(--border);
+    background:
+        radial-gradient(
+            600px 320px at 80% 100%,
+            rgba(201, 168, 76, 0.16),
+            transparent 70%
+        ),
+        radial-gradient(
+            500px 300px at 0% 0%,
+            rgba(147, 164, 255, 0.1),
+            transparent 70%
+        ),
+        var(--surface);
+    overflow: hidden;
+    color: var(--text);
+}
+
+.case-preview-text {
+    padding-bottom: 40px;
+}
+
+.case-preview-title {
+    margin: 14px 0 0;
+    font-size: clamp(24px, 2.8vw, 30px);
+    line-height: 1.15;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+}
+
+.case-preview-sub {
+    margin: 10px 0 0;
+    max-width: 360px;
+    font-size: 15.5px;
+    color: var(--muted);
+}
+
+.case-preview-btn {
     margin-top: 24px;
+}
+
+.case-preview:hover .case-preview-btn svg {
+    transform: translateX(3px);
+}
+
+.case-preview-btn svg {
+    transition: transform 0.2s var(--ease);
+}
+
+.case-preview-phones {
+    position: relative;
+    height: 340px;
+}
+
+.case-preview .pp {
+    position: absolute;
+    bottom: -60px;
+    width: 170px;
+    padding: 7px;
+    border-radius: 28px;
+    transition: transform 0.45s var(--ease);
+}
+
+.case-preview .pp .phone-screen {
+    border-radius: 22px;
+}
+
+.case-preview .pp-center {
+    left: 50%;
+    z-index: 2;
+    width: 190px;
+    bottom: -40px;
+    transform: translateX(-50%);
+}
+
+.case-preview .pp-left {
+    left: calc(50% - 215px);
+    transform: rotate(-6deg);
+}
+
+.case-preview .pp-right {
+    left: calc(50% + 45px);
+    transform: rotate(6deg);
+}
+
+.case-preview:hover .pp-center {
+    transform: translateX(-50%) translateY(-10px);
+}
+
+.case-preview:hover .pp-left {
+    transform: rotate(-8deg) translate(-8px, -4px);
+}
+
+.case-preview:hover .pp-right {
+    transform: rotate(8deg) translate(8px, -4px);
+}
+
+.project-feature .project-cta {
+    margin-top: 24px;
+}
+
+@media (max-width: 860px) {
+    .case-preview {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .case-preview-text {
+        padding-bottom: 0;
+    }
+}
+
+@media (max-width: 640px) {
+    .case-preview {
+        padding: 28px 20px 0;
+    }
+
+    .case-preview-phones {
+        height: 280px;
+    }
+
+    .case-preview .pp {
+        width: 130px;
+    }
+
+    .case-preview .pp-center {
+        width: 150px;
+    }
+
+    .case-preview .pp-left {
+        left: calc(50% - 150px);
+    }
+
+    .case-preview .pp-right {
+        left: calc(50% + 20px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .case-preview .pp {
+        transition: none;
+    }
 }
