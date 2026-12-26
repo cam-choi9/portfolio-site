@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>AI Wedding Planner case study · Jaeseok Choi</title>
+        <meta name="description" content="Case study: the AI Wedding Planner, a mobile-first Next.js and Supabase app with row-level security, invite-only sign-up and a Claude-powered assistant." />
+        <meta name="theme-color" content="#0c0c0b" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="AI Wedding Planner case study · Jaeseok Choi" />
+        <meta property="og:description" content="Case study: the AI Wedding Planner, a mobile-first Next.js and Supabase app with row-level security, invite-only sign-up and a Claude-powered assistant." />
+        <meta property="og:url" content="https://jaeseok-choi.com/projects/wedding-planner" />
+        <link rel="canonical" href="https://jaeseok-choi.com/projects/wedding-planner" />
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap"
+        />
+        <link rel="stylesheet" href="/styles.css" />
+        <script>
+            document.documentElement.classList.add("js");
+        </script>
+    </head>
+    <body data-page="projects" class="cs-page">
+        <a class="skip-link" href="#main">Skip to content</a>
+
+        <header class="top-nav" id="topNav">
+            <div class="wrap nav-inner">
+                <a href="/" class="nav-home" aria-label="Jaeseok Choi, home">
+                    <span class="nav-mark">JC</span>
+                    <span class="nav-name">Jaeseok Choi</span>
+                </a>
+                <button
+                    class="nav-toggle"
+                    id="navToggle"
+                    type="button"
+                    aria-label="Open menu"
+                    aria-expanded="false"
+                    aria-controls="navMenu"
+                >
+                    <span></span>
+                </button>
+                <nav class="nav-menu" id="navMenu" aria-label="Main">
+                    <ul class="nav-links">
+                        <li><a href="/" class="nav-link" data-page="home">Home</a></li>
+                        <li><a href="/experience" class="nav-link" data-page="experience">Experience</a></li>
+                        <li><a href="/projects" class="nav-link active" data-page="projects" aria-current="page">Projects</a></li>
+                        <li><a href="/skills" class="nav-link" data-page="skills">Skills</a></li>
+                    </ul>
+                    <span class="nav-divider" aria-hidden="true"></span>
+                    <div class="nav-social">
+                        <a
+                            href="https://github.com/cam-choi9"
+                            target="_blank"
+                            rel="noopener"
+                            class="nav-icon"
+                            aria-label="GitHub"
+                            ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a
+                        >
+                        <a
+                            href="https://www.linkedin.com/in/jaeseokchoi/"
+                            target="_blank"
+                            rel="noopener"
+                            class="nav-icon"
+                            aria-label="LinkedIn"
+                            ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a
+                        >
+                        <a
+                            href="/Jaeseok_Choi_Resume.pdf"
+                            target="_blank"
+                            rel="noopener"
+                            class="btn btn-secondary btn-sm nav-resume"
+                            >Resume</a
+                        >
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+                <main id="main">
+            <section class="wrap page-header cs-header reveal">
+                <a href="/projects" class="cs-back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> All projects</a>
+                <div class="cs-hero">
+                    <div class="cs-hero-text">
+                        <span class="eyebrow"><span class="dot"></span>Case study</span>
+                        <h1 class="page-title">AI Wedding Planner</h1>
+                        <p class="page-lede">
+                            A mobile-first planning app I'm building for my own
+                            wedding with a product designer. Budget, payments,
+                            vendors, guests and tasks live in one place, so the
+                            two of us can see the whole plan on our phones.
+                        </p>
+                        <dl class="cs-facts">
+                            <div><dt>Role</dt><dd>Solo developer: product, front end, back end, data</dd></div>
+                            <div><dt>Status</dt><dd>In development, private invite-only beta</dd></div>
+                            <div><dt>Stack</dt><dd>Next.js 14, Supabase (PostgreSQL), NextAuth, Claude API, Vercel</dd></div>
+                        </dl>
+                        <p class="cs-note">
+                            The screens on this page show a made-up demo couple,
+                            Alex &amp; Jordan. Real couples' data stays private
+                            behind sign-in.
+                        </p>
+                    </div>
+                    <figure class="cs-hero-phone">
+                        <div class="phone">
+                            <video
+                                class="phone-screen"
+                                src="/project_images/wedding-planner/tour.mp4"
+                                poster="/project_images/wedding-planner/home.webp"
+                                autoplay
+                                muted
+                                loop
+                                playsinline
+                                preload="metadata"
+                                aria-label="Short looping tour of the app: Home, Plan, an item page, Money, the Journey timeline and the guest list"
+                            ></video>
+                        </div>
+                        <figcaption>A 15-second loop through six screens.</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="section cs-section">
+                <div class="wrap section-grid">
+                    <div class="section-side">
+                        <div class="section-side-inner reveal">
+                            <div class="section-index">01</div>
+                            <h2 class="section-title">The problem</h2>
+                        </div>
+                    </div>
+                    <div class="cs-prose reveal">
+                        <p>
+                            Planning a wedding had too many moving parts for a
+                            spreadsheet. Every vendor has its own payment
+                            schedule, the guest list has its own sheet, and the
+                            to-dos live somewhere else again. Answering a simple
+                            question like "what do we owe this month?" meant
+                            checking three places.
+                        </p>
+                        <p>
+                            I wanted one app that both of us could open on a
+                            phone and see, at a glance, what's paid, what's due
+                            and what's next.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section cs-section">
+                <div class="wrap section-grid">
+                    <div class="section-side">
+                        <div class="section-side-inner reveal">
+                            <div class="section-index">02</div>
+                            <h2 class="section-title">How I worked</h2>
+                        </div>
+                    </div>
+                    <div class="cs-prose reveal">
+                        <ol class="feature-list">
+                            <li>
+                                <strong>Tested on my own phone, then fixed what got in the way.</strong>
+                                Most changes started as a note from using the
+                                app for our real planning.
+                            </li>
+                            <li>
+                                <strong>Studied patterns before redesigning.</strong>
+                                For the mobile redesign I looked at how wedding
+                                planners, task apps, budget apps and day
+                                planners show progress, then proposed mockups
+                                before writing code.
+                            </li>
+                            <li>
+                                <strong>Measured design options instead of guessing.</strong>
+                                For the guest list I built three designs as a
+                                clickable prototype and counted the taps for
+                                the four most common jobs: 40, 30 and 25.
+                            </li>
+                            <li>
+                                <strong>Kept a decision log.</strong>
+                                Every non-obvious choice is written down with
+                                the options I rejected and why, so I can defend
+                                each part of the app.
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section cs-section">
+                <div class="wrap">
+                    <div class="cs-section-head reveal">
+                        <div class="section-index">03</div>
+                        <h2 class="section-title">What I built</h2>
+                        <p class="section-lede">
+                            Six screens from the phone app, each with one
+                            decision behind it.
+                        </p>
+                    </div>
+
+                    <div class="shots">
+                        <figure class="shot reveal">
+                            <div class="phone"><img class="phone-screen" src="/project_images/wedding-planner/home.webp" alt="Home screen: 140 days to go, 41% paid ring with $10,850 paid of $26,700, task and vendor counts, and a Next up list" width="390" height="844" loading="lazy" decoding="async" /></div>
+                            <figcaption>
+                                <h3>Home at a glance</h3>
+                                <p>A countdown, a paid ring and a "Next up" list
+                                that mixes payments and tasks by date. Tasks
+                                show as counts, not a percentage, because the
+                                list keeps growing and a percentage would drop
+                                every time you add work.</p>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="shot reveal">
+                            <div class="phone"><img class="phone-screen" src="/project_images/wedding-planner/plan-items.webp" alt="Plan screen: item cards grouped by category, each with a vendor status dot, total cost and amount paid" width="390" height="844" loading="lazy" decoding="async" /></div>
+                            <figcaption>
+                                <h3>Plan: hold to move</h3>
+                                <p>Item cards with a colored dot for vendor
+                                status. Holding a card lets you drag it to a new
+                                spot, like reordering cities in a weather app. I
+                                wrote the touch handling myself and worked
+                                around an iOS quirk where touch events stay on
+                                the card you first pressed.</p>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="shot reveal">
+                            <div class="phone"><img class="phone-screen" src="/project_images/wedding-planner/item-page.webp" alt="Catering item page with payment, vendor and task sections, each showing progress and what's next" width="390" height="844" loading="lazy" decoding="async" /></div>
+                            <figcaption>
+                                <h3>One page per item</h3>
+                                <p>Payments, the vendor and the to-dos for one
+                                item, all editable in place. After each save the
+                                app re-reads only the lists that changed, so
+                                Home, Plan and Money always agree.</p>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="shot reveal">
+                            <div class="phone"><img class="phone-screen" src="/project_images/wedding-planner/money.webp" alt="Money screen: a donut chart of who paid what, an overdue banner, filter chips and spending by category" width="390" height="844" loading="lazy" decoding="async" /></div>
+                            <figcaption>
+                                <h3>Money by payer</h3>
+                                <p>Who paid what, what's overdue and what's
+                                left per category. I found a bug where the ring
+                                showed less than its own "% paid" label:
+                                payments with no payer were left out of the
+                                ring. They now get their own slice.</p>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="shot reveal">
+                            <div class="phone"><img class="phone-screen" src="/project_images/wedding-planner/journey.webp" alt="Journey timeline: tasks and payments grouped by month on a vertical line" width="390" height="844" loading="lazy" decoding="async" /></div>
+                            <figcaption>
+                                <h3>Journey to the day</h3>
+                                <p>Tasks and payments on one timeline, month by
+                                month, ending at the wedding day, with filters
+                                for upcoming, overdue and done.</p>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="shot reveal">
+                            <div class="phone"><img class="phone-screen" src="/project_images/wedding-planner/guests.webp" alt="Guest list: names with one-tap RSVP status chips and a strip of field tabs above" width="390" height="844" loading="lazy" decoding="async" /></div>
+                            <figcaption>
+                                <h3>Guest list "lens"</h3>
+                                <p>Instead of a wide table that scrolls
+                                sideways, names stay put and a tab strip picks
+                                one field (RSVP, Sent, Table and more) to edit
+                                next to every name. Status uses text and a
+                                symbol, never color alone.</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section cs-section">
+                <div class="wrap section-grid">
+                    <div class="section-side">
+                        <div class="section-side-inner reveal">
+                            <div class="section-index">04</div>
+                            <h2 class="section-title">Under the hood</h2>
+                            <p class="section-lede">
+                                The parts you can't see on a screen.
+                            </p>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="cs-cards">
+                            <div class="mini-card reveal">
+                                <span class="kicker-muted">Security</span>
+                                <h3>Each couple sees only their own data</h3>
+                                <p>
+                                    Every table has row-level security, which
+                                    means the database itself filters rows by
+                                    who is asking. Each request carries a
+                                    short-lived token for the signed-in user,
+                                    and summary views run as that user too. A
+                                    test with a stranger's token returns zero
+                                    rows.
+                                </p>
+                            </div>
+                            <div class="mini-card reveal">
+                                <span class="kicker-muted">Onboarding</span>
+                                <h3>Invite-only sign-up</h3>
+                                <p>
+                                    Google sign-in checks an invite list, and a
+                                    new couple sets up their wedding in one
+                                    database function that runs as a single
+                                    transaction, so a double tap can't create
+                                    two weddings. If the invite list can't be
+                                    read, sign-in fails closed.
+                                </p>
+                            </div>
+                            <div class="mini-card reveal">
+                                <span class="kicker-muted">Data changes</span>
+                                <h3>Schema changes without downtime</h3>
+                                <p>
+                                    Database changes ship in two steps: first
+                                    add the new shape, deploy, then convert old
+                                    rows and tighten the rules. The live app
+                                    keeps working before, during and after.
+                                </p>
+                            </div>
+                            <div class="mini-card reveal">
+                                <span class="kicker-muted">AI</span>
+                                <h3>Assistant that asks before it writes</h3>
+                                <p>
+                                    A Claude-powered assistant answers from the
+                                    live planning data and proposes changes as
+                                    structured actions. Nothing is saved until
+                                    the user approves it.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="stack cs-stack reveal" aria-label="Architecture">
+                            <p class="stack-title">Architecture</p>
+                            <ol class="stack-list">
+                                <li class="stack-item"><span class="stack-node">01</span><span><span class="stack-layer">App</span><span class="stack-tech">Next.js 14</span><span class="stack-desc">React front end and API routes</span></span></li>
+                                <li class="stack-item"><span class="stack-node">02</span><span><span class="stack-layer">Auth</span><span class="stack-tech">NextAuth</span><span class="stack-desc">Google sign-in with an invite list</span></span></li>
+                                <li class="stack-item"><span class="stack-node">03</span><span><span class="stack-layer">Database</span><span class="stack-tech">Supabase (PostgreSQL)</span><span class="stack-desc">Row-level security, summary views</span></span></li>
+                                <li class="stack-item"><span class="stack-node">04</span><span><span class="stack-layer">AI engine</span><span class="stack-tech">Claude API</span><span class="stack-desc">Assistant and weekly briefing</span></span></li>
+                                <li class="stack-item"><span class="stack-node">05</span><span><span class="stack-layer">Hosting</span><span class="stack-tech">Vercel</span><span class="stack-desc">Auto-deploys on every push to main</span></span></li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="wrap cs-end reveal">
+                <a href="/projects" class="text-link cs-back-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Back to all projects</a>
+            </section>
+        </main>
+</main>
+
+        <footer class="site-footer">
+            <div class="wrap footer-inner">
+                <p class="footer-text">
+                    Designed and built by Jaeseok Choi in plain HTML, CSS and
+                    JavaScript. Version-controlled with Git and deployed on
+                    Vercel. Set in Inter.
+                </p>
+                <div class="footer-links">
+                    <a
+                        href="https://github.com/cam-choi9"
+                        target="_blank"
+                        rel="noopener"
+                        class="nav-icon"
+                        aria-label="GitHub"
+                        ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a
+                    >
+                    <a
+                        href="https://www.linkedin.com/in/jaeseokchoi/"
+                        target="_blank"
+                        rel="noopener"
+                        class="nav-icon"
+                        aria-label="LinkedIn"
+                        ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a
+                    >
+                </div>
+            </div>
+        </footer>
+
+        <script src="/script.js"></script>
+    </body>
+</html>

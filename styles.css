@@ -2090,3 +2090,222 @@ a.mini-card:hover {
         align-items: flex-start;
     }
 }
+
+/* ==========================================================================
+   Case study page (/projects/wedding-planner)
+   ========================================================================== */
+
+.cs-header {
+    padding-top: 56px;
+}
+
+.cs-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    color: var(--muted);
+    transition: color 0.2s ease;
+}
+
+.cs-back:hover {
+    color: var(--text);
+}
+
+.cs-back svg,
+.cs-back-link svg {
+    width: 15px;
+    height: 15px;
+}
+
+.cs-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 64px;
+    align-items: center;
+    margin-top: 32px;
+}
+
+.cs-facts {
+    display: grid;
+    gap: 14px;
+    margin: 32px 0 0;
+    padding: 22px 24px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: rgba(255, 255, 255, 0.015);
+}
+
+.cs-facts div {
+    display: grid;
+    grid-template-columns: 76px minmax(0, 1fr);
+    gap: 16px;
+}
+
+.cs-facts dt {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--faint);
+    padding-top: 3px;
+}
+
+.cs-facts dd {
+    margin: 0;
+    font-size: 15px;
+    color: var(--text);
+}
+
+.cs-note {
+    margin: 18px 0 0;
+    font-size: 13.5px;
+    color: var(--faint);
+}
+
+.cs-hero-phone {
+    margin: 0;
+}
+
+.cs-hero-phone figcaption {
+    margin-top: 14px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--faint);
+}
+
+/* Phone frame around screenshots and the tour video */
+.phone {
+    position: relative;
+    padding: 10px;
+    border-radius: 40px;
+    background: #1d1d1b;
+    border: 1px solid var(--border-strong);
+    box-shadow:
+        0 30px 60px -20px rgba(0, 0, 0, 0.6),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.04);
+}
+
+.phone-screen {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 390 / 844;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 30px;
+    background: #fffdf9;
+}
+
+.cs-prose {
+    max-width: 680px;
+}
+
+.cs-prose p {
+    margin: 0;
+    font-size: 17px;
+    color: var(--muted);
+}
+
+.cs-prose p + p {
+    margin-top: 16px;
+}
+
+.cs-section-head {
+    max-width: 640px;
+}
+
+.shots {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 56px 40px;
+    margin-top: 48px;
+}
+
+.shot {
+    margin: 0;
+}
+
+.shot .phone {
+    max-width: 280px;
+    margin: 0 auto;
+}
+
+.shot figcaption {
+    margin-top: 24px;
+}
+
+.shot h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 650;
+    letter-spacing: -0.015em;
+}
+
+.shot p {
+    margin: 8px 0 0;
+    font-size: 15px;
+    color: var(--muted);
+}
+
+.cs-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.cs-stack {
+    margin-top: 16px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+}
+
+.cs-end {
+    padding-top: 72px;
+}
+
+@media (max-width: 1024px) {
+    .shots {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 860px) {
+    .cs-hero {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .cs-hero-phone {
+        max-width: 280px;
+        margin: 0 auto;
+    }
+
+    .cs-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .cs-header {
+        padding-top: 32px;
+    }
+
+    .shots {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+
+    .cs-facts div {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    .cs-stack {
+        padding: 24px 20px;
+    }
+}
+
+.case-head .case-link {
+    margin-top: 24px;
+}
