@@ -1294,6 +1294,205 @@ a.mini-card:hover {
     color: var(--muted);
 }
 
+/* Samsung figures drawn in HTML/CSS (replace old screenshots) */
+.highlight-figure.viz {
+    padding: 20px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.viz-flow,
+.viz-pipeline {
+    display: flex;
+    align-items: stretch;
+    gap: 10px;
+}
+
+.viz-node {
+    flex: 1 1 0;
+    padding: 14px 16px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.viz-node b {
+    display: block;
+    font-size: 17px;
+    letter-spacing: -0.015em;
+}
+
+.viz-node span {
+    display: block;
+    margin-top: 2px;
+    font-size: 12.5px;
+    line-height: 1.4;
+    color: var(--muted);
+}
+
+.viz-node.accent {
+    border-color: var(--accent-line);
+    background: var(--accent-soft);
+}
+
+.viz-node.accent b {
+    color: var(--accent-strong);
+}
+
+.viz-arrow {
+    flex: 0 0 18px;
+    align-self: center;
+    height: 1px;
+    background: var(--border-strong);
+    position: relative;
+}
+
+.viz-arrow::after {
+    content: "";
+    position: absolute;
+    right: -1px;
+    top: -4px;
+    border: 4.5px solid transparent;
+    border-left: 6px solid var(--border-strong);
+    border-right: 0;
+}
+
+.viz-bars {
+    display: grid;
+    gap: 14px;
+    margin-top: 22px;
+}
+
+.viz-bar-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 13.5px;
+}
+
+.viz-bar-head span {
+    color: var(--muted);
+}
+
+.viz-bar-head b {
+    font-family: var(--font-mono);
+    font-weight: 500;
+}
+
+.viz-track {
+    margin-top: 6px;
+    height: 8px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    overflow: hidden;
+}
+
+.viz-fill {
+    width: var(--v);
+    height: 100%;
+    border-radius: inherit;
+    background: var(--green);
+    transform-origin: left center;
+}
+
+.viz-fill.accent {
+    background: var(--accent);
+}
+
+.viz-fill.muted {
+    background: var(--faint);
+}
+
+.js .reveal .viz-fill {
+    transform: scaleX(0);
+    transition: transform 1s var(--ease) 0.2s;
+}
+
+.js .reveal.in .viz-fill {
+    transform: scaleX(1);
+}
+
+.viz-bar p {
+    margin: 4px 0 0;
+    font-size: 12px;
+    color: var(--faint);
+}
+
+.viz-col {
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.viz-col-label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--faint);
+}
+
+.viz-chip {
+    padding: 9px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.03);
+    font-size: 13px;
+    line-height: 1.35;
+}
+
+.viz-chip.accent {
+    border-color: var(--accent-line);
+    background: var(--accent-soft);
+    color: var(--accent-strong);
+}
+
+.viz-chip.green {
+    border-color: rgba(126, 226, 179, 0.3);
+    background: var(--green-soft);
+    color: var(--green);
+}
+
+.highlight-stats.two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .js .reveal .viz-fill {
+        transform: none;
+        transition: none;
+    }
+}
+
+@media (max-width: 640px) {
+    .viz-flow,
+    .viz-pipeline {
+        flex-direction: column;
+    }
+
+    .viz-arrow {
+        flex-basis: 16px;
+        width: 1px;
+        height: 16px;
+    }
+
+    .viz-arrow::after {
+        right: auto;
+        left: -4px;
+        top: auto;
+        bottom: -1px;
+        border: 4.5px solid transparent;
+        border-top: 6px solid var(--border-strong);
+        border-bottom: 0;
+    }
+
+    .highlight-stats.two {
+        grid-template-columns: 1fr;
+    }
+}
+
 .highlight-pair {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));

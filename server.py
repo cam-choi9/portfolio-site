@@ -27,9 +27,13 @@ class MyHTTPRequestHandler(SimpleHTTPRequestHandler):
             self.wfile.write(b'OK')
             return
         
-        # Handle root path
-        if self.path == '/':
-            self.path = '/index.html'
+        # Handle root path and clean URLs (/experience -> experience.html),
+        # matching Vercel's cleanUrls setting
+        path, sep, rest = self.path.partition('?')
+        if path == '/':
+            self.path = '/index.html' + sep + rest
+        elif '.' not in path.rsplit('/', 1)[-1] and os.path.isfile('.' + path + '.html'):
+            self.path = path + '.html' + sep + rest
             
         return super().do_GET()
 
