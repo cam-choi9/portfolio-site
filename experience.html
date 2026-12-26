@@ -122,8 +122,35 @@
                     </div>
 
                     <div class="highlights">
+                        <article class="highlight journey reveal" aria-labelledby="journey-title">
+                            <div class="highlight-label">Team journey</div>
+                            <h3 class="highlight-title" id="journey-title">Four product teams, then one step outside</h3>
+                            <ol class="journey-steps">
+                                <li class="journey-step">
+                                    <span class="journey-team">FOTA</span>
+                                    <span class="journey-note">Tested over-the-air firmware update releases.</span>
+                                </li>
+                                <li class="journey-step">
+                                    <span class="journey-team">Bixby</span>
+                                    <span class="journey-note">Tested Bixby voice assistant releases.</span>
+                                </li>
+                                <li class="journey-step">
+                                    <span class="journey-team">Android Auto</span>
+                                    <span class="journey-note">Designed the end-to-end QA strategy and automated its test cases in Python.</span>
+                                </li>
+                                <li class="journey-step now">
+                                    <span class="journey-team">SmartThings <em>Now</em></span>
+                                    <span class="journey-note">Own the app test strategy and U.S. QA for third-party IoT devices.</span>
+                                </li>
+                            </ol>
+                            <div class="journey-branch">
+                                <span class="journey-branch-label">Branched out</span>
+                                <span class="journey-team">Samsung Wallet</span>
+                                <span class="journey-note">Stepped outside SmartThings to cover Digital Key integration.</span>
+                            </div>
+                        </article>
                         <article class="highlight featured reveal" id="smartthings">
-                            <div class="highlight-label">Featured</div>
+                            <div class="highlight-label">Featured · Automation</div>
                             <h3 class="highlight-title">SmartThings App Test Automation</h3>
                             <p class="highlight-description">
                                 Developing a Python automation tool built on
@@ -139,11 +166,13 @@
                                 <div class="highlight-stat"><b>35 → 60</b><span>IoT devices covered</span></div>
                                 <div class="highlight-stat"><b>6 → 12</b><span>devices under test</span></div>
                             </div>
+                            <ul class="team-tags" aria-label="Teams">
+                                <li class="team-tag">SmartThings</li>
+                            </ul>
                         </article>
-
                         <article class="highlight reveal" id="voc-classifier">
-                            <div class="highlight-label">AI</div>
-                            <h3 class="highlight-title">AI Integration</h3>
+                            <div class="highlight-label">AI pipeline</div>
+                            <h3 class="highlight-title">AI Pipeline for Customer Feedback</h3>
                             <p class="highlight-description">
                                 Deployed AI-driven solutions like VOC
                                 classification and LLM-optimized test case
@@ -196,83 +225,73 @@
                                     overall accuracy.
                                 </figcaption>
                             </figure>
+                            <ul class="team-tags" aria-label="Teams">
+                                <li class="team-tag">SmartThings</li>
+                            </ul>
                         </article>
-
-                        <article class="highlight reveal">
+                        <article class="highlight reveal" id="test-automation">
                             <div class="highlight-label">Automation</div>
-                            <h3 class="highlight-title">Automation &amp; Process Optimization</h3>
+                            <h3 class="highlight-title">Android Auto Test Automation</h3>
                             <p class="highlight-description">
-                                Streamlined testing workflows by optimizing
-                                300+ Python automation scripts and building
-                                Excel Visual Basic systems for inventory and
-                                issue tracking, reducing manual effort and
-                                improving reporting.
+                                Revised and optimized 300+ Python scripts that
+                                automate Android Auto test cases, including a
+                                connectivity stress framework run across 50+
+                                phones, car head units and OS versions. That
+                                work carried straight into the SmartThings app
+                                automation tool above.
                             </p>
-                            <figure class="highlight-figure viz" aria-labelledby="auto-viz-cap">
-                                <div class="viz-pipeline">
-                                    <div class="viz-col">
-                                        <span class="viz-col-label">Inputs</span>
-                                        <div class="viz-chip">VOC data</div>
-                                        <div class="viz-chip">Device inventory</div>
-                                        <div class="viz-chip">Test issues</div>
-                                    </div>
-                                    <div class="viz-arrow" aria-hidden="true"></div>
-                                    <div class="viz-col">
-                                        <span class="viz-col-label">Automation</span>
-                                        <div class="viz-chip accent">Python test scripts</div>
-                                        <div class="viz-chip accent">Excel Visual Basic macros</div>
-                                    </div>
-                                    <div class="viz-arrow" aria-hidden="true"></div>
-                                    <div class="viz-col">
-                                        <span class="viz-col-label">Outputs</span>
-                                        <div class="viz-chip green">VOC trend dashboard</div>
-                                        <div class="viz-chip green">Inventory tracking</div>
-                                        <div class="viz-chip green">Automated reports</div>
-                                    </div>
-                                </div>
-                                <div class="highlight-stats two">
-                                    <div class="highlight-stat"><b>300+</b><span>Python automation scripts optimized</span></div>
-                                    <div class="highlight-stat"><b>Excel VBA</b><span>inventory, issue tracking and reporting</span></div>
-                                </div>
-                                <figcaption id="auto-viz-cap">
-                                    How the tooling fits together: Excel
-                                    Visual Basic macros turn raw VOC,
-                                    inventory and issue data into trend
-                                    dashboards and automated reports.
-                                </figcaption>
-                            </figure>
+                            <div class="highlight-stats two">
+                                <div class="highlight-stat"><b>300+</b><span>Python test scripts optimized</span></div>
+                                <div class="highlight-stat"><b>50+</b><span>phones, head units and OS versions in stress runs</span></div>
+                            </div>
+                            <ul class="team-tags" aria-label="Teams">
+                                <li class="team-tag">Android Auto</li>
+                                <li class="team-tag">SmartThings</li>
+                            </ul>
                         </article>
-
                         <div class="highlight-pair">
                             <article class="highlight reveal">
-                                <h3 class="highlight-title">QA System Design &amp; Implementation</h3>
+                                <div class="highlight-label">QA systems</div>
+                                <h3 class="highlight-title">QA System Design &amp; Optimization</h3>
                                 <p class="highlight-description">
                                     Designed and built the QA process for U.S.
-                                    MDE testing, leveraging VOC insights,
-                                    usage data, and protocol research to
-                                    ensure Galaxy compatibility with the top
-                                    75% of SmartThings devices.
+                                    MDE testing, using VOC insights, usage data
+                                    and protocol research to keep Galaxy devices
+                                    compatible with the top 75% of SmartThings
+                                    devices. Built Excel Visual Basic tools that
+                                    turn raw test data into charts and reports.
                                 </p>
                             </article>
                             <article class="highlight reveal">
-                                <h3 class="highlight-title">Strategic Communication &amp; Testing Excellence</h3>
+                                <div class="highlight-label">Communication</div>
+                                <h3 class="highlight-title">Strategic Communication</h3>
                                 <p class="highlight-description">
-                                    Built strong relationships with global
-                                    teams and maintained a 95%+ success rate
-                                    for critical device launches through
-                                    comprehensive testing protocols and
-                                    proactive stakeholder communication.
+                                    Kept a 95%+ success rate on critical device
+                                    launches through thorough test plans and
+                                    early updates to stakeholders. Lead weekly
+                                    sessions with partners including Google, Ford
+                                    and Toyota to triage and prioritize IoT
+                                    compatibility issues.
                                 </p>
                             </article>
                             <article class="highlight reveal span-2">
-                                <h3 class="highlight-title">Multi-Team Collaboration &amp; Impact</h3>
+                                <div class="highlight-label">Collaboration</div>
+                                <h3 class="highlight-title">Multi-Team Collaboration</h3>
                                 <p class="highlight-description">
-                                    Engaged with UX design teams to provide
-                                    test device feedback and worked across
-                                    divisions to implement AI-driven
-                                    solutions, fostering innovation and
-                                    cross-functional excellence.
+                                    Worked across four product teams, then
+                                    branched outside SmartThings to cover Digital
+                                    Key integration for Samsung Wallet. Gave UX
+                                    design teams feedback on test devices and
+                                    worked across divisions to put AI tools into
+                                    everyday QA work.
                                 </p>
+                                <ul class="team-tags" aria-label="Teams">
+                                    <li class="team-tag">FOTA</li>
+                                    <li class="team-tag">Bixby</li>
+                                    <li class="team-tag">Android Auto</li>
+                                    <li class="team-tag">SmartThings</li>
+                                    <li class="team-tag">Samsung Wallet</li>
+                                </ul>
                             </article>
                         </div>
                     </div>
