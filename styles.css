@@ -1948,35 +1948,20 @@ a.mini-card:hover {
         gap: 32px;
     }
 
+    /* Mobile keeps the desktop portrait card: a large 4:5 photo with the
+       NVIDIA badge floating over its lower edge. */
     .hero-photo {
-        order: -1;
-        justify-self: stretch;
-        max-width: none;
-        display: flex;
-        align-items: center;
-        gap: 16px;
-    }
-
-    .hero-photo-frame {
-        width: 84px;
-        height: 84px;
-        aspect-ratio: auto;
-        border-radius: 22px;
-        flex: none;
-        box-shadow: none;
-    }
-
-    .hero-photo-frame::after {
-        display: none;
+        justify-self: center;
+        width: 100%;
+        max-width: 360px;
+        padding-bottom: 8px;
     }
 
     .hero-badge {
-        position: static;
+        left: 14px;
+        right: 14px;
+        bottom: 18px;
         max-width: none;
-        flex: 1;
-        backdrop-filter: none;
-        -webkit-backdrop-filter: none;
-        box-shadow: none;
     }
 
     .hero-name {
