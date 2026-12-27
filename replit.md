@@ -1,6 +1,6 @@
 # Overview
 
-This is a personal portfolio website for Jaeseok Choi, an AI and Backend Development Specialist currently working as a Software QA Engineer at Samsung Electronics. The site serves as a comprehensive showcase of professional experience, technical skills, research interests, and projects, with a particular focus on artificial intelligence, machine learning, and backend systems development.
+This is a personal portfolio website for Jaeseok Choi, an AI and Backend Development Specialist currently working as an Associate Software QA Engineer at Samsung Electronics. The site serves as a comprehensive showcase of professional experience, technical skills, research interests, and projects, with a particular focus on artificial intelligence, machine learning, and backend systems development.
 
 # User Preferences
 
