@@ -2601,3 +2601,15 @@ a.mini-card:hover {
         order: 6;
     }
 }
+
+/* "See the app in action" preview reused on the home page */
+.case-preview-home {
+    margin-top: 16px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    text-decoration: none;
+}
+
+.case-preview-home:hover {
+    border-color: var(--accent-line);
+}
