@@ -94,7 +94,7 @@
                         </p>
                         <dl class="cs-facts">
                             <div><dt>Role</dt><dd>Solo developer: product, front end, back end, data</dd></div>
-                            <div><dt>Status</dt><dd>In development, private invite-only beta</dd></div>
+                            <div><dt>Status</dt><dd>In development. My fiancée and I use it now, and a pilot with three more couples is next.</dd></div>
                             <div><dt>Stack</dt><dd>Next.js 14, Supabase (PostgreSQL), NextAuth, Claude API, Vercel</dd></div>
                         </dl>
                         <p class="cs-note">
@@ -286,6 +286,16 @@
                     <div>
                         <div class="cs-cards">
                             <div class="mini-card reveal">
+                                <span class="kicker-muted">Data model</span>
+                                <h3>Everything hangs off the item</h3>
+                                <p>
+                                    I designed the database around one idea:
+                                    each wedding item owns its vendor,
+                                    payments, tasks and components, and every
+                                    screen in the app follows that design.
+                                </p>
+                            </div>
+                            <div class="mini-card reveal">
                                 <span class="kicker-muted">Security</span>
                                 <h3>Each couple sees only their own data</h3>
                                 <p>
@@ -322,12 +332,11 @@
                             </div>
                             <div class="mini-card reveal">
                                 <span class="kicker-muted">AI</span>
-                                <h3>Assistant that asks before it writes</h3>
+                                <h3>Assistant that knows the plan</h3>
                                 <p>
-                                    A Claude-powered assistant answers from the
-                                    live planning data and proposes changes as
-                                    structured actions. Nothing is saved until
-                                    the user approves it.
+                                    A Claude-powered assistant answers
+                                    questions from the live planning data and
+                                    writes a short weekly focus summary.
                                 </p>
                             </div>
                         </div>
@@ -350,7 +359,6 @@
                 <a href="/projects" class="text-link cs-back-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Back to all projects</a>
             </section>
         </main>
-</main>
 
         <footer class="site-footer">
             <div class="wrap footer-inner">

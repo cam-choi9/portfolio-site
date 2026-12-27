@@ -113,6 +113,7 @@
                                 <li class="tag">Python</li>
                                 <li class="tag">Excel (Visual Basic &amp; Macros)</li>
                                 <li class="tag">Automation</li>
+                                <li class="tag">Local LLM</li>
                                 <li class="tag">AI-Powered Analysis</li>
                                 <li class="tag">QA Strategy</li>
                                 <li class="tag">Data Analysis</li>
@@ -126,27 +127,92 @@
                             <h3 class="highlight-title" id="journey-title">Four product teams, then one step outside</h3>
                             <ol class="journey-steps">
                                 <li class="journey-step">
+                                    <span class="journey-num">01</span>
                                     <span class="journey-team">FOTA</span>
-                                    <span class="journey-note">Tested over-the-air firmware update releases.</span>
+                                    <span class="journey-note">Tested over-the-air firmware updates and optimized 300+ Python check scripts.</span>
                                 </li>
                                 <li class="journey-step">
+                                    <span class="journey-num">02</span>
                                     <span class="journey-team">Bixby</span>
                                     <span class="journey-note">Tested Bixby voice assistant releases.</span>
                                 </li>
                                 <li class="journey-step">
+                                    <span class="journey-num">03</span>
                                     <span class="journey-team">Android Auto</span>
                                     <span class="journey-note">Designed the end-to-end QA strategy.</span>
                                 </li>
                                 <li class="journey-step now">
+                                    <span class="journey-num">04</span>
                                     <span class="journey-team">SmartThings <em>Now</em></span>
-                                    <span class="journey-note">Own the app test strategy and U.S. QA for third-party IoT devices.</span>
+                                    <span class="journey-note">Own the app test strategy and U.S. QA for third-party IoT devices, including smart locks and home keys.</span>
                                 </li>
                             </ol>
                             <div class="journey-branch">
-                                <span class="journey-branch-label">Branched out</span>
-                                <span class="journey-team">Samsung Wallet</span>
-                                <span class="journey-note">Stepped outside SmartThings to cover Digital Key integration.</span>
+                                <span class="journey-branch-label">Branched out from SmartThings</span>
+                                <span class="journey-team">Samsung Wallet · Digital Key</span>
+                                <span class="journey-note">My smart lock and home key testing in SmartThings led to covering Digital Key integration for Samsung Wallet.</span>
                             </div>
+                        </article>
+                        <article class="highlight featured reveal" id="voc-classifier">
+                            <div class="highlight-label">Featured · AI pipeline</div>
+                            <h3 class="highlight-title">VOC Analysis Tool: a Local LLM Pipeline</h3>
+                            <p class="highlight-description">
+                                Built a Python tool that sends SmartThings
+                                customer feedback (VOC) to a local LLM running
+                                on Samsung's internal GPUs and classifies the
+                                U.S.-specific issues for third-party devices.
+                                It turns 50K+ raw entries into a short list for
+                                review, so the team spends its time on real
+                                U.S. problems instead of reading everything.
+                            </p>
+                            <figure class="highlight-figure viz" aria-labelledby="voc-viz-cap">
+                                <div class="viz-flow" role="list">
+                                    <div class="viz-node" role="listitem">
+                                        <b>50K+</b>
+                                        <span>SmartThings VOC entries</span>
+                                    </div>
+                                    <div class="viz-arrow" aria-hidden="true"></div>
+                                    <div class="viz-node" role="listitem">
+                                        <b>Python tool</b>
+                                        <span>Batches entries and sends them out</span>
+                                    </div>
+                                    <div class="viz-arrow" aria-hidden="true"></div>
+                                    <div class="viz-node accent" role="listitem">
+                                        <b>Local LLM</b>
+                                        <span>Runs on internal GPUs and labels each entry</span>
+                                    </div>
+                                    <div class="viz-arrow" aria-hidden="true"></div>
+                                    <div class="viz-node" role="listitem">
+                                        <b>U.S. VOCs</b>
+                                        <span>Short list for manual review</span>
+                                    </div>
+                                </div>
+                                <div class="viz-bars">
+                                    <div class="viz-bar">
+                                        <div class="viz-bar-head"><span>Accuracy</span><b>92%+</b></div>
+                                        <div class="viz-track"><div class="viz-fill accent" style="--v: 92%"></div></div>
+                                        <p>Share of all entries labeled correctly</p>
+                                    </div>
+                                    <div class="viz-bar">
+                                        <div class="viz-bar-head"><span>Precision</span><b>83%</b></div>
+                                        <div class="viz-track"><div class="viz-fill" style="--v: 83%"></div></div>
+                                        <p>Share of flagged entries that are truly U.S.</p>
+                                    </div>
+                                </div>
+                                <figcaption id="voc-viz-cap">
+                                    The classifier is tuned to catch every
+                                    relevant third-party device case first,
+                                    which is why precision sits below accuracy.
+                                </figcaption>
+                            </figure>
+                            <div class="highlight-stats">
+                                <div class="highlight-stat"><b>50K+</b><span>VOC entries processed</span></div>
+                                <div class="highlight-stat"><b>Local LLM</b><span>on internal GPUs</span></div>
+                                <div class="highlight-stat"><b>Python</b><span>tool built end to end</span></div>
+                            </div>
+                            <ul class="team-tags" aria-label="Teams">
+                                <li class="team-tag">SmartThings</li>
+                            </ul>
                         </article>
                         <article class="highlight featured reveal" id="smartthings">
                             <div class="highlight-label">Featured · Automation</div>
@@ -158,67 +224,35 @@
                                 has replaced over 50% of the team's manual
                                 test scope. Coverage is growing from 35 to 60
                                 IoT devices, and doubling the Galaxy mobile
-                                devices under test raised U.S. market coverage
-                                to 50%.
+                                devices under test grew U.S. market coverage
+                                by 250%.
                             </p>
                             <div class="highlight-stats">
                                 <div class="highlight-stat"><b>50%+</b><span>of manual test scope replaced</span></div>
                                 <div class="highlight-stat"><b>35 → 60</b><span>IoT devices covered</span></div>
-                                <div class="highlight-stat"><b>+100%</b><span>Galaxy mobile devices, raising U.S. market coverage to 50%</span></div>
+                                <div class="highlight-stat"><b>+100%</b><span>Galaxy mobile devices, growing U.S. market coverage by 250%</span></div>
                             </div>
                             <ul class="team-tags" aria-label="Teams">
                                 <li class="team-tag">SmartThings</li>
                             </ul>
                         </article>
-                        <article class="highlight reveal" id="voc-classifier">
-                            <div class="highlight-label">AI pipeline</div>
-                            <h3 class="highlight-title">AI Pipeline for Customer Feedback</h3>
+                        <article class="highlight reveal" id="fota-scripts">
+                            <div class="highlight-label">Automation · FOTA</div>
+                            <h3 class="highlight-title">Test Script Optimization After Firmware Updates</h3>
                             <p class="highlight-description">
-                                Deployed AI-driven solutions like VOC
-                                classification and LLM-optimized test case
-                                creation, accelerating analysis across the
-                                division.
+                                On the FOTA team, every over-the-air firmware
+                                update had to be checked for basic phone
+                                functions like calls and messages. I reviewed
+                                300+ existing Python check scripts, one per
+                                function, and helped optimize how fast they
+                                run.
                             </p>
-                            <figure class="highlight-figure viz" aria-labelledby="voc-viz-cap">
-                                <div class="viz-flow" role="list">
-                                    <div class="viz-node" role="listitem">
-                                        <b>50K+</b>
-                                        <span>SmartThings VOC entries</span>
-                                    </div>
-                                    <div class="viz-arrow" aria-hidden="true"></div>
-                                    <div class="viz-node accent" role="listitem">
-                                        <b>AI classifier</b>
-                                        <span>Flags U.S.-specific issues</span>
-                                    </div>
-                                    <div class="viz-arrow" aria-hidden="true"></div>
-                                    <div class="viz-node" role="listitem">
-                                        <b>Smaller set</b>
-                                        <span>U.S. VOCs for manual review</span>
-                                    </div>
-                                </div>
-                                <div class="viz-bars">
-                                    <div class="viz-bar">
-                                        <div class="viz-bar-head"><span>Accuracy</span><b>92%+</b></div>
-                                        <div class="viz-track"><div class="viz-fill" style="--v: 92%"></div></div>
-                                        <p>Share of all entries labeled correctly</p>
-                                    </div>
-                                    <div class="viz-bar">
-                                        <div class="viz-bar-head"><span>Precision</span><b>83%</b></div>
-                                        <div class="viz-track"><div class="viz-fill muted" style="--v: 83%"></div></div>
-                                        <p>Share of flagged entries that are truly U.S.</p>
-                                    </div>
-                                </div>
-                                <figcaption id="voc-viz-cap">
-                                    Trained an AI classifier to extract
-                                    U.S.-specific VOCs from 50K+ SmartThings
-                                    entries to reduce the scope of manual
-                                    review. Tuned it to favor catching every
-                                    relevant case over precision (83%),
-                                    keeping overall accuracy above 92%.
-                                </figcaption>
-                            </figure>
+                            <div class="highlight-stats two">
+                                <div class="highlight-stat"><b>300+</b><span>Python scripts reviewed</span></div>
+                                <div class="highlight-stat"><b>Calls &amp; messages</b><span>basic functions checked after each update</span></div>
+                            </div>
                             <ul class="team-tags" aria-label="Teams">
-                                <li class="team-tag">SmartThings</li>
+                                <li class="team-tag">FOTA</li>
                             </ul>
                         </article>
                         <article class="highlight reveal" id="qa-systems">
@@ -316,9 +350,10 @@
                             <div class="highlight-label">Collaboration</div>
                             <h3 class="highlight-title">Multi-Team Collaboration</h3>
                             <p class="highlight-description">
-                                Worked across four product teams, then
-                                branched outside SmartThings to cover Digital
-                                Key integration for Samsung Wallet. Gave UX
+                                Worked across four product teams. My smart
+                                lock and home key work in SmartThings then led
+                                to covering Digital Key integration for
+                                Samsung Wallet. Gave UX
                                 design teams feedback on test devices and
                                 worked across divisions to put AI tools into
                                 everyday QA work.
