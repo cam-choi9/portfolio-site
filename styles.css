@@ -2647,3 +2647,38 @@ a.mini-card:hover {
         font-size: 22px;
     }
 }
+
+/* Home experience entries as separate cards, matching Projects and Skills */
+.entries .entry {
+    margin: 0;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    background: rgba(255, 255, 255, 0.015);
+}
+
+.entries .entry + .entry {
+    margin-top: 16px;
+}
+
+@media (hover: hover) {
+    .entries:hover > .entry:not(:hover) {
+        opacity: 1;
+    }
+
+    .entries:hover > .entry:hover {
+        background: rgba(255, 255, 255, 0.03);
+        box-shadow: none;
+        border-color: var(--border-strong);
+    }
+}
+
+@media (max-width: 640px) {
+    .entries .entry {
+        padding: 24px 20px;
+    }
+
+    .entries .entry + .entry {
+        margin-top: 12px;
+        border-top: 1px solid var(--border);
+    }
+}
