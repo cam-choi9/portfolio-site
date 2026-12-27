@@ -2449,3 +2449,155 @@ a.mini-card:hover {
         transition: none;
     }
 }
+
+/* ==========================================================================
+   Samsung team journey as a timeline, AKP photos uncropped (Dec 2026)
+   ========================================================================== */
+
+.journey-step {
+    position: relative;
+}
+
+.journey-step::after {
+    content: "";
+    position: absolute;
+    top: -7px;
+    left: 0;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--bg);
+    border: 2px solid var(--border-strong);
+}
+
+.journey-step.now::after {
+    background: var(--accent);
+    border-color: var(--accent);
+    box-shadow: 0 0 0 4px var(--accent-soft);
+}
+
+.journey-num {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: var(--faint);
+}
+
+.journey-step.now .journey-num {
+    color: var(--accent);
+}
+
+@media (max-width: 860px) {
+    /* Vertical timeline: one line, a dot per team, the branch off SmartThings */
+    .journey-steps {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .journey-step {
+        padding: 0 0 22px 34px;
+        border-top: 0;
+    }
+
+    .journey-step::before {
+        content: "";
+        position: absolute;
+        left: 6px;
+        top: 14px;
+        bottom: -2px;
+        width: 2px;
+        background: var(--border-strong);
+    }
+
+    .journey-step.now::before {
+        background: linear-gradient(var(--accent-line), transparent);
+    }
+
+    .journey-step::after {
+        top: 2px;
+        left: 0;
+        width: 14px;
+        height: 14px;
+    }
+
+    .journey-step.now {
+        padding-bottom: 18px;
+    }
+
+    .journey-branch {
+        position: relative;
+        margin: 0 0 0 34px;
+        padding: 14px 16px;
+        border: 1px dashed var(--accent-line);
+        border-radius: 12px;
+        background: var(--accent-soft);
+    }
+
+    .journey-branch::before {
+        content: "";
+        position: absolute;
+        left: -27px;
+        top: -18px;
+        width: 26px;
+        height: 40px;
+        border-left: 2px dashed var(--accent-line);
+        border-bottom: 2px dashed var(--accent-line);
+        border-bottom-left-radius: 12px;
+    }
+}
+
+/* AKP photos: show the whole picture at its own shape, no crop */
+.highlight-figure img.photo {
+    aspect-ratio: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.highlight-figure img.photo.tall {
+    max-width: 460px;
+    margin: 0 auto;
+    display: block;
+}
+
+@media (max-width: 480px) {
+    .highlight-stats {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile hero order: name, then the photo card, then the intro */
+@media (max-width: 860px) {
+    .hero-grid {
+        gap: 0;
+    }
+
+    .hero-copy {
+        display: contents;
+    }
+
+    .hero-copy .eyebrow {
+        order: 1;
+        justify-self: start;
+    }
+
+    .hero-name {
+        order: 2;
+    }
+
+    .hero-photo {
+        order: 3;
+        margin: 28px 0 12px;
+    }
+
+    .hero-role {
+        order: 4;
+    }
+
+    .hero-intro {
+        order: 5;
+    }
+
+    .hero-actions {
+        order: 6;
+    }
+}
