@@ -80,3 +80,14 @@
         observer.observe(el);
     });
 })();
+
+// Autoplaying videos (case study tour): respect "reduce motion" by pausing
+// and showing controls instead.
+(function () {
+    if (!window.matchMedia || !window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    document.querySelectorAll("video[autoplay]").forEach(function (v) {
+        v.removeAttribute("autoplay");
+        v.pause();
+        v.controls = true;
+    });
+})();
