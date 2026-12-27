@@ -2613,3 +2613,37 @@ a.mini-card:hover {
 .case-preview-home:hover {
     border-color: var(--accent-line);
 }
+
+/* Home highlights as short intro facts (words, not just numbers) */
+.metrics-intro .metric-value {
+    font-size: 26px;
+    letter-spacing: -0.025em;
+    line-height: 1.15;
+}
+
+.metrics-intro .metric-value .metric-sub {
+    display: block;
+    margin-top: 4px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--accent);
+}
+
+@media (max-width: 640px) {
+    .metrics-intro {
+        grid-template-columns: 1fr;
+    }
+
+    .metrics-intro .metric {
+        border-left: 0;
+    }
+
+    .metrics-intro .metric + .metric {
+        border-top: 1px solid var(--border);
+    }
+
+    .metrics-intro .metric-value {
+        font-size: 22px;
+    }
+}
